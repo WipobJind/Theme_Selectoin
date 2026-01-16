@@ -1,95 +1,13 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: Arial, sans-serif;
-}
-
-.app {
+.light {
+  background-color: white;
+  color: black;
   min-height: 100vh;
   padding: 20px;
 }
 
-.app.light {
-  background-color: #ffffff;
-  color: #000000;
-}
-
-.app.dark {
-  background-color: #1a1a1a;
-  color: #ffffff;
-}
-
-header {
-  text-align: center;
+.dark {
+  background-color: #222;
+  color: white;
+  min-height: 100vh;
   padding: 20px;
-  margin-bottom: 20px;
-}
-
-.content {
-  display: flex;
-  gap: 20px;
-  justify-content: center;
-  flex-wrap: wrap;
-}
-
-.settings-panel, .preview-card {
-  padding: 20px;
-  border-radius: 8px;
-  min-width: 300px;
-}
-
-.light .settings-panel, .light .preview-card {
-  background-color: #f0f0f0;
-  border: 1px solid #ccc;
-}
-
-.dark .settings-panel, .dark .preview-card {
-  background-color: #2d2d2d;
-  border: 1px solid #444;
-}
-
-.setting-group {
-  margin: 15px 0;
-}
-
-.setting-group label {
-  display: block;
-  margin-bottom: 8px;
-  font-weight: bold;
-}
-
-button {
-  padding: 10px 20px;
-  margin-right: 10px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  cursor: pointer;
-}
-
-.light button {
-  background-color: #fff;
-  color: #000;
-}
-
-.dark button {
-  background-color: #444;
-  color: #fff;
-  border-color: #666;
-}
-
-button.active {
-  background-color: #007bff;
-  color: #fff;
-  border-color: #007bff;
-}
-
-.reset-btn {
-  margin-top: 20px;
-  background-color: #dc3545;
-  color: #fff;
-  border-color: #dc3545;
 }

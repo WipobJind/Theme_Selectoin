@@ -8,12 +8,10 @@ export default function App() {
   const { theme } = useSettings();
 
   return (
-    <div className={`app ${theme}`}>
+    <div className={theme === "dark" ? "dark" : "light"}>
       <Header />
-      <div className="content">
-        <SettingsPanel />
-        <PreviewCard />
-      </div>
+      <SettingsPanel />
+      <PreviewCard />
     </div>
   );
 }

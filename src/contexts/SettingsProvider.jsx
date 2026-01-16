@@ -17,7 +17,7 @@ export function SettingsProvider({ children }) {
     isFirstRender.current = false;
   }, []);
 
-  // Save to localStorage when theme or language changes (skip first render)
+  // Save to localStorage when theme or language changes
   useEffect(() => {
     if (isFirstRender.current) {
       return;
